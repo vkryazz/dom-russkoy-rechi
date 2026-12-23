@@ -178,7 +178,7 @@
         const b = el.getBoundingClientRect();
         const at = `${reveal.x - (b.left - s.left)}px ${reveal.y - (b.top - s.top)}px`;
         const r = Math.max(reveal.r - 14, 0);
-        el.style.backgroundImage = `radial-gradient(circle at ${at}, #f7f7f4 ${r}px, #17170f ${r + 10}px)`;
+        el.style.backgroundImage = `radial-gradient(circle at ${at}, var(--paper) ${r}px, #17170f ${r + 10}px)`;
       });
     };
 
