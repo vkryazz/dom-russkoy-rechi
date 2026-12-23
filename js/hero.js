@@ -205,6 +205,8 @@
         listen();
       })
       .fromTo([lead, button], { autoAlpha: 0, y: 16 }, { autoAlpha: 1, y: 0, duration: .8, stagger: .1, clearProps: 'transform', immediateRender: false }, '-=.75')
+      /* Шапка и лента проявляются в тот же момент, что описание, кнопка и билет */
+      .add(() => root.classList.add('is-staged'), '<')
       .fromTo(ticket, { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: 1, clearProps: 'transform', immediateRender: false }, '<.1');
   }
 
