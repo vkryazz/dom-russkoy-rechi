@@ -7,7 +7,8 @@ html { scroll-padding-top: 0; }
 .header, .header.is-stuck { position: absolute; left: 0; right: 0; background: none; box-shadow: none; border-bottom: 1px solid rgb(255 255 255 / .3); color: #fff; transition: opacity .8s; }
 .header__logo img { filter: brightness(0) invert(1); }
 .header :focus-visible { outline-color: currentColor; }
-.is-intro .header { opacity: 0; }
+.trust { transition: opacity .8s; }
+.is-intro:not(.is-staged) :is(.header, .trust) { opacity: 0; }
 
 /* Лента */
 .trust { --cell: inherit; padding: 0; }
