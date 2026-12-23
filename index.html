@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дом русской речи: школа Анны Бруссер</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Мастер-классы, курсы и занятия по технике речи по методике Театрального института имени Щукина.">
+<link rel="preload" href="fonts/Wremena-Light.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="fonts/InterTight-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/ribbon-lines.css">
+<link rel="stylesheet" href="css/ribbon-hero.css">
+<script>
+  /* Вступление. Если скрипты не загрузились, экран показывается без анимации */
+  function showHero() { document.documentElement.classList.remove('is-intro'); }
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('is-intro');
+  setTimeout(function () { if (!window.heroStarted) showHero(); }, 5000);
+</script>
+</head>
+<body>
+
+<header class="header">
+  <button class="header__toggle" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+  <nav class="header__nav" id="menu" aria-label="Основное меню">
+    <a href="#catalog">Каталог</a>
+    <a href="#events">Мероприятия</a>
+    <a href="#about">О нас</a>
+    <a href="#business">Бизнесу</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+  <a class="header__logo" href="./" aria-label="Дом русской речи, на главную"><img src="img/logo.svg" width="162" height="20" alt=""></a>
+  <a class="header__cart" href="#cart">Корзина <span>(0)</span></a>
+</header>
+
+<main>
+  <section class="hero hero--left" data-depth="0 .5 .9" aria-labelledby="hero-title">
+    <div class="hero__scene">
+      <picture>
+        <source media="(max-width: 900px)" srcset="img/hero.jpg" width="2560" height="1191">
+        <img class="hero__photo" src="img/hero-left.jpg" width="1812" height="1072" alt="" fetchpriority="high">
+      </picture>
+      <canvas class="hero__canvas" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="hero__copy">
+      <h1 class="hero__title" id="hero-title">Дом, где рождается <br>убедительная речь <br>для&nbsp;дела и&nbsp;для&nbsp;жизни</h1>
+      <p class="hero__lead">Мастер-классы, курсы и&nbsp;занятия по&nbsp;технике речи по&nbsp;методике Театрального института имени&nbsp;Щукина</p>
+      <a class="button" href="#catalog">Подобрать программу</a>
+    </div>
+
+    <a class="ticket" href="#events">
+      <span class="ticket__body">
+        <span class="ticket__photo">
+          <img src="img/ticket.jpg" width="800" height="428" alt="">
+          <span class="ticket__tags"><span>Москва</span><span>4&nbsp;000&nbsp;руб.</span></span>
+        </span>
+        <span class="ticket__date">17 декабря</span>
+        <span class="ticket__text">Мастер-класс «Дикция и&nbsp;речь». Участники получат готовую механику управления голосом.</span>
+      </span>
+      <span class="ticket__stub"><span>Купить билет</span></span>
+    </a>
+  </section>
+
+  <section class="trust" aria-labelledby="trust-title">
+    <h2 class="trust__title" id="trust-title">Нам доверяют</h2>
+    <div class="ribbon">
+      <ul class="ribbon__set">
+        <li><img src="img/clients/sber.png" width="392" height="63" alt="Сбербанк" style="--w: 131"></li>
+        <li><img src="img/clients/ozon.png" width="273" height="60" alt="Ozon" style="--w: 91"></li>
+        <li><img src="img/clients/gazprom.png" width="237" height="117" alt="Газпром" style="--w: 79"></li>
+        <li><img src="img/clients/ren.png" width="96" height="111" alt="РЕН ТВ" style="--w: 32"></li>
+        <li><img src="img/clients/echo.png" width="324" height="156" alt="Радио «Эхо Москвы»" style="--w: 92"></li>
+        <li><img src="img/clients/kultura.png" width="363" height="93" alt="Телеканал «Культура»" style="--w: 120"></li>
+        <li><img src="img/clients/mayak.png" width="174" height="120" alt="Радио «Маяк»" style="--w: 58"></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="courses courses--plain" id="catalog" aria-labelledby="courses-title">
+    <div class="courses__head">
+      <h2 class="title" id="courses-title">Выберите свое <br>направление обучения</h2>
+      <a class="courses__all" href="#catalog">Все программы</a>
+    </div>
+    <ul class="courses__list">
+      <li><a class="course" href="#catalog">
+        <span class="course__num">(01)</span>
+        <img class="course__art" src="img/engravings/tambourine.svg" width="200" height="197" alt="" data-move="tambourine">
+        <h3 class="course__title">Мастер-классы</h3>
+        <p class="course__text">Три часа живой практики в&nbsp;Москве, на&nbsp;Арбате: дыхание, дикция, работа с&nbsp;залом и&nbsp;камерой</p>
+        <span class="course__foot"><span>от&nbsp;4&nbsp;000&nbsp;руб.</span><span class="course__more">В&nbsp;каталог</span></span>
+      </a></li>
+      <li><a class="course" href="#catalog">
+        <span class="course__num">(02)</span>
+        <img class="course__art" src="img/engravings/hare.svg" width="353" height="197" alt="" data-move="hare">
+        <h3 class="course__title">Курсы в&nbsp;записи</h3>
+        <p class="course__text">Техника речи по&nbsp;методике Щукинского института в&nbsp;своем ритме. Записи остаются у&nbsp;вас</p>
+        <span class="course__foot"><span>от&nbsp;4&nbsp;000&nbsp;руб.</span><span class="course__more">В&nbsp;каталог</span></span>
+      </a></li>
+      <li><a class="course" href="#catalog">
+        <span class="course__num">(03)</span>
+        <img class="course__art" src="img/engravings/wheel.svg" width="200" height="198" alt="" data-move="wheel">
+        <h3 class="course__title">Личные занятия</h3>
+        <p class="course__text">С&nbsp;Анной Бруссер или Екатериной Корнейчук под вашу задачу: выступление, эфир, переговоры</p>
+        <span class="course__foot"><span>от&nbsp;5&nbsp;000&nbsp;руб.</span><span class="course__more">В&nbsp;каталог</span></span>
+      </a></li>
+      <li><a class="course" href="#catalog">
+        <span class="course__num">(04)</span>
+        <img class="course__art" src="img/engravings/head.svg" width="223" height="196" alt="" data-move="head">
+        <h3 class="course__title">Педагогам</h3>
+        <p class="course__text">Повышение квалификации для педагогов речи. Диплом установленного образца</p>
+        <span class="course__foot"><span>по&nbsp;запросу</span><span class="course__more">В&nbsp;каталог</span></span>
+      </a></li>
+    </ul>
+  </section>
+
+  <section class="events" id="events" aria-labelledby="events-title">
+    <h2 class="title" id="events-title">Ближайшие <br>мероприятия</h2>
+    <p class="events__month">Декабрь 2026</p>
+    <ul class="events__list">
+      <li class="event">
+        <div class="event__head">
+          <time class="event__date" datetime="2026-12-17T19:00">
+            <span class="event__day"><span class="event__mask"><span>17</span></span><span class="event__mask"><span>чт</span></span></span>
+            <span class="event__time">19:00</span>
+          </time>
+          <div class="event__about">
+            <h3 class="event__title">Культура и&nbsp;техника речи</h3>
+            <p class="event__host"><img src="img/anna.jpg" width="430" height="574" alt="">Анна Бруссер</p>
+          </div>
+          <div class="event__buy">
+            <p class="event__price">10&nbsp;000&nbsp;руб.</p>
+            <a class="button button--dark" href="#cart">Купить билет</a>
+          </div>
+          <button class="event__toggle" type="button" aria-expanded="true" aria-controls="event-1" aria-label="Подробнее о&nbsp;мастер-классе"><svg viewBox="0 0 32 16" width="32" height="16" aria-hidden="true"><path d="M1 1l15 14L31 1"/></svg></button>
+        </div>
+        <div class="event__more" id="event-1"><div class="event__inner">
+          <div class="event__photo"><img src="img/curtain.jpg" width="900" height="1368" alt="" loading="lazy"></div>
+          <p class="event__text">Дикция, интонация и&nbsp;нормы русского языка, чтобы звучать ясно и&nbsp;грамотно</p>
+          <div class="event__body">
+            <p>За&nbsp;три часа разберем, из&nbsp;чего складывается грамотная и&nbsp;живая речь: где ставить ударения и&nbsp;паузы, как интонация меняет смысл фразы и&nbsp;какие ошибки слушатель замечает первыми.</p>
+            <p>Каждый прием сразу пробуем вслух, по&nbsp;методике Театрального института имени&nbsp;Щукина. Занятие рассчитано на&nbsp;взрослых без актерского опыта: тех, кто выступает, ведет переговоры или работает в&nbsp;кадре.</p>
+          </div>
+          <dl class="event__facts">
+            <div><dt>Начало</dt><dd>17&nbsp;декабря, четверг, 19:00</dd></div>
+            <div><dt>Длительность</dt><dd>3&nbsp;часа</dd></div>
+            <div><dt>Формат</dt><dd>Офлайн, в&nbsp;Москве</dd></div>
+          </dl>
+        </div></div>
+      </li>
+      <li class="event">
+        <div class="event__head">
+          <time class="event__date" datetime="2026-12-19T19:00">
+            <span class="event__day"><span class="event__mask"><span>19</span></span><span class="event__mask"><span>сб</span></span></span>
+            <span class="event__time">19:00</span>
+          </time>
+          <div class="event__about">
+            <h3 class="event__title">Дикция и&nbsp;речь</h3>
+            <p class="event__host"><img src="img/anna.jpg" width="430" height="574" alt="">Анна Бруссер</p>
+          </div>
+          <div class="event__buy">
+            <p class="event__price">10&nbsp;000&nbsp;руб.</p>
+            <a class="button button--dark" href="#cart">Купить билет</a>
+          </div>
+          <button class="event__toggle" type="button" aria-expanded="true" aria-controls="event-2" aria-label="Подробнее о&nbsp;мастер-классе"><svg viewBox="0 0 32 16" width="32" height="16" aria-hidden="true"><path d="M1 1l15 14L31 1"/></svg></button>
+        </div>
+        <div class="event__more" id="event-2"><div class="event__inner">
+          <div class="event__photo"><img src="img/ticket.jpg" width="800" height="428" alt="" loading="lazy"></div>
+          <p class="event__text">Участники получат готовую механику управления голосом</p>
+          <div class="event__body">
+            <p>Начнем с&nbsp;дыхания: на&nbsp;нем держится голос, когда вы волнуетесь или говорите долго. Затем перейдем к&nbsp;дикции и&nbsp;разберем, как произносить слова четко, без напряжения и&nbsp;спешки.</p>
+            <p>Три часа практики по&nbsp;методике Театрального института имени&nbsp;Щукина. Специальная подготовка не&nbsp;нужна, а&nbsp;упражнения можно повторять дома: перед выступлением, переговорами или съемкой.</p>
+          </div>
+          <dl class="event__facts">
+            <div><dt>Начало</dt><dd>19&nbsp;декабря, суббота, 19:00</dd></div>
+            <div><dt>Длительность</dt><dd>3&nbsp;часа</dd></div>
+            <div><dt>Формат</dt><dd>Офлайн, в&nbsp;Москве</dd></div>
+          </dl>
+        </div></div>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<script src="js/gsap.min.js" onerror="showHero()"></script>
+<script src="js/SplitText.min.js" onerror="showHero()"></script>
+<script src="js/hero.js" onerror="showHero()"></script>
+<script src="js/trust.js"></script>
+<script src="js/courses.js"></script>
+<script src="js/events.js"></script>
+</body>
+</html>
