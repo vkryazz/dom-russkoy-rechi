@@ -1,0 +1,5 @@
+/* Лента логотипов в прежнем виде, с линиями. Подключена в сохранённых вариантах */
+.trust { --line: rgb(23 23 15 / .16); }
+.trust .label { margin-bottom: 24px; }
+.ribbon { border-block: 1px solid var(--line); -webkit-mask-image: none; mask-image: none; }
+.ribbon__set li { height: calc(var(--cell) * .42); border-right: 1px solid var(--line); }

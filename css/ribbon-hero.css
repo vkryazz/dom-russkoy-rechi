@@ -1,0 +1,52 @@
+/* Первый экран: прозрачная шапка лежит на фото, под фото вплотную стоит лента логотипов.
+   Фото и лента вместе занимают ровно высоту окна */
+:root { --cell: max(160px, 13.4vw); --ribbon: clamp(56px, 4.6vw, 96px); }
+html { scroll-padding-top: 0; }
+
+/* Шапка не закреплена и уходит вместе с фото */
+.header, .header.is-stuck { position: absolute; left: 0; right: 0; background: none; box-shadow: none; border-bottom: 1px solid rgb(255 255 255 / .3); color: #fff; transition: opacity .8s; }
+.header__logo img { filter: brightness(0) invert(1); }
+.header :focus-visible { outline-color: currentColor; }
+.is-intro .header { opacity: 0; }
+
+/* Лента */
+.trust { --cell: inherit; padding: 0; }
+.trust__title { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.ribbon { height: var(--ribbon); border-top: 0; box-sizing: border-box; }
+.ribbon__set li { height: 100%; }
+.ribbon__set img { width: calc(var(--cell) * var(--w) / 250); }
+
+@media (min-width: 901px) {
+  .hero { height: calc(100svh - var(--ribbon)); min-height: 520px; }
+}
+
+/* На телефоне билет стоит под фото, поэтому лента встаёт между ними */
+@media (max-width: 900px) {
+  :root { --cell: 136px; --ribbon: 56px; --scene: max(calc(100svh - var(--ribbon)), 540px); }
+  main { position: relative; }
+  .hero__scene, .hero__copy { height: var(--scene); min-height: 0; }
+  .hero__copy { padding-top: calc(var(--header) + 40px); }
+  .trust { position: absolute; top: var(--scene); left: 0; right: 0; }
+  .ticket { margin-top: calc(var(--ribbon) + 40px); }
+
+  /* Открытое меню: светлый лист, тёмный текст */
+  .header__nav { color: var(--ink); }
+  .header.is-open { border-color: rgb(23 23 15 / .16); background: var(--paper); color: var(--ink); }
+  .header.is-open .header__logo img { filter: none; }
+}
+
+/* Между блоками ровно 120 px: весь отступ стоит сверху у каждого следующего блока */
+:root { --between: 120px; }
+.courses--plain, .events { padding-top: var(--between); padding-bottom: 0; }
+main > section:last-child { padding-bottom: var(--between); }
+@media (max-width: 900px) { .ticket { padding-bottom: 0; } }
+
+/* Афиша: название стоит рядом с Анной, цена рядом с кнопкой, обе пары на одной линии */
+.event__about, .event__buy { justify-content: flex-end; gap: 20px; }
+.event__host { gap: 12px; min-height: 52px; }
+.event__host img { width: 48px; height: 48px; }
+@media (min-width: 1101px) {
+  /* Стрелка на уровне названия: поле 40, кнопка 52, промежуток 20, половина строки */
+  .event__toggle { top: auto; bottom: calc(112px + clamp(26px, 2.1vw, 40px) * .45 - 22px); }
+}
+@media (max-width: 640px) { .event__buy { justify-content: space-between; } }
